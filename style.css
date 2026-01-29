@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffe6f0;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  padding: 40px 20px;
+}
+
+.active {
+  display: block;
+}
+
+.melody {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 28px;
+  background: #ff5fa2;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.message {
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  margin: 20px auto;
+  line-height: 1.7;
+  font-size: 15px;
+
+  max-width: 380px;   /* ⭐ ความกว้างกรอบ */
+}
+
+.progress-box {
+  width: 300px;
+  height: 14px;
+  background: #ffd6e8;
+  border-radius: 20px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background: #ff5fa2;
+  border-radius: 20px;
+  transition: width 0.2s ease;
+}
+
+#progress-text {
+  font-size: 14px;
+  color: #ff5fa2;
+}

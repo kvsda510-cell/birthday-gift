@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start" class="page active">
+  <img src="melody-start.png" class="melody">
+  <h1>Happy Birthday na kubbb 🎂</h1>
+  <p>ไข่มีอะไรจะให้กีสด้วยแหละ 💕</p>
+  <button onclick="goLoading()">START</button>
+</div>
+
+<div id="loading" class="page">
+  <img src="melody-loading.png" class="melody">
+  <h2>Loading....</h2>
+ 
+  <div class="progress-box">
+    <div id="progress-bar"></div>
+  </div>
+
+  <p id="progress-text">0%</p>
+</div>
+
+</div>
+
+<div id="lock" class="page">
+  <img src="melody-lock.png" class="melody">
+  <h3>ใส่รหัส 
+    คำใบ้ วันเกิดกีส 6ตัว 💗</h3>
+  <input type="password" id="code" placeholder="วันเกิด (6 ตัว)">
+  <br><br>
+  <button onclick="checkCode()">ยืนยัน</button>
+</div>
+
+<div id="success" class="page">
+  <img src="melody-success.png" class="melody">
+  <h2>💖 สุขสันต์วันเกิดนะกีส 💖</h2>
+
+  <p class="message">
+    มีความสุขมากๆนะกีส สุขภาพร่างกายแข็งแรง 
+    ขอให้กีสติดมหาลัยที่กีสอยากเข้าอยากเรียน
+    ไข่อยู่ตรงนี้นะ บางทีอาจจะอยู่หน้ากีสบ้างในบางเรื่อง ข้างกีสบ้างในบางเรื่อง หรือบางครั้งอาจจะอยู่ข้างหลังกีสบ้างในบางเรื่อง
+    แต่ไข่จะไม่ทิ้งกีสไปไหนกีสสำคัญและเป็นคนที่ไข่รักมากๆเลยนะ อยู่กันไปแบบนี้นานๆนะ ยิ้มเยอะๆ ร้องน้อยๆ รักตัวเองชมตัวเองมากๆ
+    สุขสันต์วันเกิดนะ ❤️
+  </p>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
